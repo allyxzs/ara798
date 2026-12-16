@@ -1,0 +1,169 @@
+{
+  "entradas": [
+    "main"
+  ],
+  "simbolos": [
+    {
+      "nome": "main",
+      "tipo": "funcao",
+      "arquivo": "app.py",
+      "linha": 10,
+      "linhas": 18,
+      "referencia": [
+        "processar_pedido",
+        "gerar_relatorio"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "processar_pedido",
+      "tipo": "funcao",
+      "arquivo": "pedidos.py",
+      "linha": 22,
+      "linhas": 34,
+      "referencia": [
+        "calcular_total",
+        "salvar_pedido"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "calcular_total",
+      "tipo": "funcao",
+      "arquivo": "pedidos.py",
+      "linha": 60,
+      "linhas": 21,
+      "referencia": [
+        "arredondar"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "arredondar",
+      "tipo": "funcao",
+      "arquivo": "util.py",
+      "linha": 8,
+      "linhas": 9,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "salvar_pedido",
+      "tipo": "funcao",
+      "arquivo": "pedidos.py",
+      "linha": 85,
+      "linhas": 16,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "gerar_relatorio",
+      "tipo": "funcao",
+      "arquivo": "relatorios.py",
+      "linha": 14,
+      "linhas": 27,
+      "referencia": [
+        "formatar_moeda"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "formatar_moeda",
+      "tipo": "funcao",
+      "arquivo": "util.py",
+      "linha": 20,
+      "linhas": 11,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "exportar_csv_legado",
+      "tipo": "funcao",
+      "arquivo": "api_publica.py",
+      "linha": 30,
+      "linhas": 24,
+      "referencia": [
+        "formatar_data_legado"
+      ],
+      "exportado": true
+    },
+    {
+      "nome": "formatar_data_legado",
+      "tipo": "funcao",
+      "arquivo": "util.py",
+      "linha": 34,
+      "linhas": 13,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "funcao_esquecida",
+      "tipo": "funcao",
+      "arquivo": "legado.py",
+      "linha": 12,
+      "linhas": 42,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "ClasseAntiga",
+      "tipo": "classe",
+      "arquivo": "legado.py",
+      "linha": 60,
+      "linhas": 88,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "ajudante_orfao",
+      "tipo": "funcao",
+      "arquivo": "legado.py",
+      "linha": 155,
+      "linhas": 19,
+      "referencia": [
+        "util_morto"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "util_morto",
+      "tipo": "funcao",
+      "arquivo": "util.py",
+      "linha": 52,
+      "linhas": 14,
+      "referencia": [],
+      "exportado": false
+    },
+    {
+      "nome": "ciclo_a",
+      "tipo": "funcao",
+      "arquivo": "legado.py",
+      "linha": 180,
+      "linhas": 17,
+      "referencia": [
+        "ciclo_b"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "ciclo_b",
+      "tipo": "funcao",
+      "arquivo": "legado.py",
+      "linha": 200,
+      "linhas": 15,
+      "referencia": [
+        "ciclo_a"
+      ],
+      "exportado": false
+    },
+    {
+      "nome": "TAXA_ANTIGA",
+      "tipo": "constante",
+      "arquivo": "pedidos.py",
+      "linha": 5,
+      "linhas": 1,
+      "referencia": [],
+      "exportado": false
+    }
+  ]
+}
