@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="526" viewBox="0 0 880 526">
+<rect width="880" height="526" fill="#f7f1de"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="22" fill="#2f4423">ARA 798 — jardim podado: vivos × galhos secos</text>
+<text x="24" y="58" font-family="monospace" font-size="12" fill="#6b5a43">verde = vivo · marrom = morto (podar) · âmbar = exportado, revisar · tamanho ∝ linhas</text>
+<rect x="170" y="84" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="84" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="114" font-family="monospace" font-size="13" fill="#2f4423">api_publica.py</text>
+<line x1="196" y1="130" x2="196" y2="114" stroke="#c99700" stroke-width="3"/>
+<circle cx="196" cy="108" r="8" fill="none" stroke="#c99700" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="196" y="146" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">exportar_csv_leg</text>
+<rect x="170" y="148" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="148" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="178" font-family="monospace" font-size="13" fill="#2f4423">app.py</text>
+<line x1="196" y1="194" x2="196" y2="178" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="191" cy="174" r="8" fill="#3e7d32"/><circle cx="201" cy="174" r="8" fill="#57a047"/><circle cx="196" cy="169" r="7" fill="#3e7d32"/>
+<text x="196" y="210" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">main</text>
+<rect x="170" y="212" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="212" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="242" font-family="monospace" font-size="13" fill="#2f4423">legado.py</text>
+<line x1="196" y1="258" x2="196" y2="242" stroke="#8a5a33" stroke-width="3"/>
+<path d="M196 242 l-14 -14 M196 242 l14 -17 M196 236 l-7 -14" stroke="#8a5a33" stroke-width="3" fill="none"/>
+<line x1="187" y1="252" x2="205" y2="252" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="196" y="274" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">funcao_esquecida</text>
+<line x1="270" y1="258" x2="270" y2="242" stroke="#8a5a33" stroke-width="3"/>
+<path d="M270 242 l-20 -20 M270 242 l20 -23 M270 236 l-10 -20" stroke="#8a5a33" stroke-width="3" fill="none"/>
+<line x1="261" y1="252" x2="279" y2="252" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="270" y="274" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">ClasseAntiga</text>
+<line x1="344" y1="258" x2="344" y2="242" stroke="#8a5a33" stroke-width="3"/>
+<path d="M344 242 l-10 -10 M344 242 l10 -13 M344 236 l-5 -10" stroke="#8a5a33" stroke-width="3" fill="none"/>
+<line x1="335" y1="252" x2="353" y2="252" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="344" y="274" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">ajudante_orfao</text>
+<line x1="418" y1="258" x2="418" y2="242" stroke="#b07a45" stroke-width="3"/>
+<path d="M418 242 l-9 -9 M418 242 l9 -12 M418 236 l-5 -9" stroke="#b07a45" stroke-width="3" fill="none"/>
+<line x1="409" y1="252" x2="427" y2="252" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="418" y="274" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">ciclo_a</text>
+<line x1="492" y1="258" x2="492" y2="242" stroke="#b07a45" stroke-width="3"/>
+<path d="M492 242 l-9 -9 M492 242 l9 -12 M492 236 l-5 -9" stroke="#b07a45" stroke-width="3" fill="none"/>
+<line x1="483" y1="252" x2="501" y2="252" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="492" y="274" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">ciclo_b</text>
+<rect x="170" y="276" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="276" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="306" font-family="monospace" font-size="13" fill="#2f4423">pedidos.py</text>
+<line x1="196" y1="322" x2="196" y2="306" stroke="#8a5a33" stroke-width="3"/>
+<path d="M196 306 l-7 -7 M196 306 l7 -10 M196 300 l-4 -7" stroke="#8a5a33" stroke-width="3" fill="none"/>
+<line x1="187" y1="316" x2="205" y2="316" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="196" y="338" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">TAXA_ANTIGA</text>
+<line x1="270" y1="322" x2="270" y2="306" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="264" cy="302" r="9" fill="#3e7d32"/><circle cx="276" cy="302" r="9" fill="#57a047"/><circle cx="270" cy="296" r="8" fill="#3e7d32"/>
+<text x="270" y="338" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">processar_pedido</text>
+<line x1="344" y1="322" x2="344" y2="306" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="339" cy="302" r="8" fill="#3e7d32"/><circle cx="349" cy="302" r="8" fill="#57a047"/><circle cx="344" cy="297" r="7" fill="#3e7d32"/>
+<text x="344" y="338" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">calcular_total</text>
+<line x1="418" y1="322" x2="418" y2="306" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="414" cy="302" r="7" fill="#3e7d32"/><circle cx="422" cy="302" r="7" fill="#57a047"/><circle cx="418" cy="298" r="6" fill="#3e7d32"/>
+<text x="418" y="338" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">salvar_pedido</text>
+<rect x="170" y="340" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="340" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="370" font-family="monospace" font-size="13" fill="#2f4423">relatorios.py</text>
+<line x1="196" y1="386" x2="196" y2="370" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="191" cy="366" r="8" fill="#3e7d32"/><circle cx="201" cy="366" r="8" fill="#57a047"/><circle cx="196" cy="361" r="7" fill="#3e7d32"/>
+<text x="196" y="402" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">gerar_relatorio</text>
+<rect x="170" y="404" width="686" height="48" rx="6" fill="#5d4030"/>
+<rect x="170" y="404" width="686" height="10" rx="5" fill="#7a5a40"/>
+<text x="24" y="434" font-family="monospace" font-size="13" fill="#2f4423">util.py</text>
+<line x1="196" y1="450" x2="196" y2="434" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="192" cy="430" r="7" fill="#3e7d32"/><circle cx="200" cy="430" r="7" fill="#57a047"/><circle cx="196" cy="426" r="6" fill="#3e7d32"/>
+<text x="196" y="466" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">arredondar</text>
+<line x1="270" y1="450" x2="270" y2="434" stroke="#3e7d32" stroke-width="3"/>
+<circle cx="266" cy="430" r="7" fill="#3e7d32"/><circle cx="274" cy="430" r="7" fill="#57a047"/><circle cx="270" cy="426" r="6" fill="#3e7d32"/>
+<text x="270" y="466" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">formatar_moeda</text>
+<line x1="344" y1="450" x2="344" y2="434" stroke="#c99700" stroke-width="3"/>
+<circle cx="344" cy="428" r="7" fill="none" stroke="#c99700" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="344" y="466" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">formatar_data_le</text>
+<line x1="418" y1="450" x2="418" y2="434" stroke="#b07a45" stroke-width="3"/>
+<path d="M418 434 l-9 -9 M418 434 l9 -12 M418 428 l-5 -9" stroke="#b07a45" stroke-width="3" fill="none"/>
+<line x1="409" y1="444" x2="427" y2="444" stroke="#b3392e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="418" y="466" font-family="monospace" font-size="8" fill="#6b5a43" text-anchor="middle">util_morto</text>
+<text x="24" y="510" font-family="monospace" font-size="13" fill="#2f4423">poda segura: 196 linhas (53.1%) · revisar: 37 linhas</text>
+</svg>
